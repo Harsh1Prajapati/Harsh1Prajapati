@@ -3,6 +3,8 @@
 AI Analyst Intern at S3K Technologies, Mumbai. I build AI automations, data tools and web apps, and I test them before
 they go out.
 
+**Portfolio:** https://harsh-prajapati-hp.vercel.app
+
 ## Projects
 
 | Project | What it does | Built with |
@@ -26,4 +28,4 @@ they go out.
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/harsh-prajapati-hp2004) · [LeetCode](https://leetcode.com/u/Harsh31Prajapati/) · [HackerRank](https://www.hackerrank.com/profile/Harsh_Prajapatii)
+[Portfolio](https://harsh-prajapati-hp.vercel.app) · [LinkedIn](https://linkedin.com/in/harsh-prajapati-hp2004) · [LeetCode](https://leetcode.com/u/Harsh31Prajapati/) · [HackerRank](https://www.hackerrank.com/profile/Harsh_Prajapatii)
