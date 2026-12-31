@@ -1,25 +1,28 @@
 # Hi, I'm Harsh Prajapati
 
-Final-year B.Tech IT student at Vidyalankar Institute of Technology, Mumbai, and AI Analyst Intern at S3K Technologies.
-I'm interested in AI automation, data analytics and backend development.
+AI Analyst Intern at S3K Technologies, Mumbai. I build AI automations, data tools and web apps, and I test them before
+they go out.
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | [Asklytics](https://github.com/Harsh1Prajapati/Asklytics) · [live](https://asklytics-hp.netlify.app) | Ask questions about financial data in plain English (team project) | React, FastAPI, SQL, PyTorch |
+| [DataPulse AI](https://github.com/Harsh1Prajapati/datapulse-ai) · [live](https://harsh1prajapati.github.io/datapulse-ai/) | A check-up for CSV files, with a repaired copy | Python, FastAPI, JavaScript |
+| [LifeLink](https://github.com/Harsh1Prajapati/blood-bank-management) | Blood bank management, from donor to patient (with Souvik Routh) | Flask, React, TypeScript, SQLite |
+| [Product Review System](https://github.com/Harsh1Prajapati/product-review-system) · [demo](https://harsh1prajapati.github.io/product-review-system/) | Reviews with a fair ranking and a moderation desk | React, TypeScript, Express, SQLite |
+| [CPU Scheduling Simulator](https://github.com/Harsh1Prajapati/cpu-scheduling-simulator) · [live](https://harsh1prajapati.github.io/cpu-scheduling-simulator/) | Eight scheduling algorithms, step by step | JavaScript |
 | [Photo Declutterer](https://github.com/Harsh1Prajapati/photo-declutterer) | Finds blurry and duplicate photos with deep learning | PyTorch, CLIP, Streamlit |
 | [CashBook](https://github.com/Harsh1Prajapati/CashBook-by-HP) · [live](https://cashbookhp.netlify.app) | A private cash ledger that runs in the browser | JavaScript, HTML, CSS |
-| [Product Review System](https://github.com/Harsh1Prajapati/product-review-system) | Dashboard and REST API for product reviews | React, Express, SQLite |
 
-**In progress:** EduDoc AI, my final-year project for academic documents.
+**In progress:** EduDoc AI, a team project that writes academic plans and question papers.
 
 ## Tech
 
 **Languages:** Python, Java, JavaScript, TypeScript, SQL  
 **Web and backend:** FastAPI, Flask, React, Express  
 **Data and ML:** PyTorch, Pandas  
-**Tools:** Docker, Git
+**Tools:** Docker, Git, GitHub Actions
 
 ## Connect
 
